@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دليل مستشفيات مصر</title>
+  <meta name="description" content="دليل إلكتروني للبحث عن المستشفيات في مصر حسب المحافظة والنوع والتخصص.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand">🏥 دليل مستشفيات مصر</div>
+      <a href="#hospitals">المستشفيات</a>
+    </nav>
+    <div class="hero-content">
+      <span class="badge">دليل صحي إلكتروني</span>
+      <h1>اعثر على المستشفى المناسبة بسهولة</h1>
+      <p>ابحث بالاسم أو المحافظة أو نوع المستشفى، واعرض بيانات الاتصال والعنوان.</p>
+      <a class="btn" href="#hospitals">ابدأ البحث</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="stats">
+      <div><strong id="totalCount">0</strong><span>مستشفى في قاعدة البيانات</span></div>
+      <div><strong id="govCount">0</strong><span>محافظة</span></div>
+      <div><strong id="publicCount">0</strong><span>مستشفى حكومي/تعليمي/تأمين</span></div>
+    </section>
+
+    <section id="hospitals" class="directory">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Hospital Directory</span>
+          <h2>دليل المستشفيات</h2>
+        </div>
+        <button id="resetBtn" class="ghost">مسح الفلاتر</button>
+      </div>
+
+      <div class="filters">
+        <label>
+          البحث
+          <input id="searchInput" type="search" placeholder="مثال: الساحل، بنها، أطفال...">
+        </label>
+        <label>
+          المحافظة
+          <select id="govFilter"><option value="">كل المحافظات</option></select>
+        </label>
+        <label>
+          النوع
+          <select id="typeFilter"><option value="">كل الأنواع</option></select>
+        </label>
+      </div>
+
+      <div id="resultsInfo" class="results-info"></div>
+      <div id="cards" class="cards"></div>
+      <div id="empty" class="empty" hidden>لا توجد نتائج مطابقة للبحث.</div>
+    </section>
+
+    <section class="notice">
+      <h3>ملاحظة مهمة</h3>
+      <p>بيانات الدليل مأخوذة من صفحات دليل المستشفيات التابعة لوزارة الصحة والسكان المصرية، ويجب التأكد من رقم الهاتف والخدمة قبل الذهاب لأن البيانات قد تتغير.</p>
+      <a href="https://www.mohp.gov.eg/" target="_blank" rel="noopener">المصدر الرسمي: وزارة الصحة والسكان المصرية ↗</a>
+    </section>
+  </main>
+
+  <footer>© 2026 دليل مستشفيات مصر — مشروع ويب تعليمي</footer>
+  <script src="script.js"></script>
+</body>
+</html>
